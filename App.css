@@ -1,0 +1,20 @@
+.App {
+  /* no text-align center, natural flow */
+}
+
+/* Custom selection */
+::selection {
+  background-color: rgb(139 92 246 / 0.3);
+  color: hsl(var(--foreground));
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgb(139 92 246 / 0.3);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(139 92 246 / 0.5);
+}
